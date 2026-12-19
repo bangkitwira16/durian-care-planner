@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Durian Care Planner</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Durian Care Planner</h1>
+      <p class="sub">Your own care rules, turned into a schedule for every tree.</p>
+    </header>
+
+    <section class="card">
+      <h2>Log work or a growth event</h2>
+      <form id="log">
+        <label>Tree <select id="log-tree"></select></label>
+        <label>Date <input type="date" id="log-date" required /></label>
+        <label>What
+          <select id="log-type">
+            <option value="done">Task done</option>
+            <option value="flowering">Flowering</option>
+            <option value="fruit-set">Fruit set</option>
+            <option value="harvest">Harvest</option>
+          </select>
+        </label>
+        <label id="log-rule-wrap">Rule <select id="log-rule"></select></label>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <h2>Plan</h2>
+        <div class="controls">
+          <label>From <input type="date" id="from" /></label>
+          <label>Days <input type="number" id="days" value="90" min="7" max="730" /></label>
+          <button id="download">Download calendar (.ics)</button>
+        </div>
+      </div>
+      <ul id="conflicts" class="conflicts"></ul>
+      <div id="plan"></div>
+    </section>
+
+    <section class="card">
+      <h2>Care rules</h2>
+      <p class="hint">Write your own intervals and amounts. Changes apply as you type.</p>
+      <textarea id="rules" rows="14" spellcheck="false"></textarea>
+      <p id="rules-error" class="error"></p>
+    </section>
+
+    <section class="card">
+      <h2>Log</h2>
+      <ul id="events" class="events"></ul>
+    </section>
+
+    <footer>All data in this demo is made up. Nothing leaves your browser.</footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
