@@ -1,0 +1,41 @@
+# Example care rules for young durian trees.
+#
+# Every interval below is a placeholder to show the format. Replace the
+# intervals, notes and amounts with your own practice before relying on them.
+
+# Two fertilizer jobs on the same tree should be at least 14 days apart.
+spacing fertilize 14d
+
+rule "NPK 16-16-16"
+  task fertilize
+  when stage vegetative
+  when age ..3y
+  every 30d
+  window 7d
+  note "Amount per tree: write your own"
+
+rule "Magnesium sulfat"
+  task fertilize
+  when stage vegetative
+  every 90d
+  window 14d
+  note "Amount per tree: write your own"
+
+rule "Abu + sekam bakar"
+  task soil
+  when age ..3y
+  every 120d
+  window 14d
+  note "Spread around the drip line"
+
+rule "Pupuk tinggi kalium"
+  task fertilize
+  when stage generative
+  after flowering +30d
+  window 7d
+  note "Amount per tree: write your own"
+
+rule "Perkiraan panen"
+  task harvest
+  after flowering +100d..+120d
+  note "Check fruit daily in this window"

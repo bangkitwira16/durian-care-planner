@@ -1,0 +1,17 @@
+{
+  "name": "Sample orchard (made-up data)",
+  "trees": [
+    { "id": "A1", "label": "North corner", "block": "A", "planted": "2025-06-10" },
+    { "id": "A2", "label": "Near the gate", "block": "A", "planted": "2025-06-10" },
+    { "id": "B1", "label": "Old tree", "block": "B", "planted": "2021-01-15" },
+    { "id": "B2", "label": "By the well", "block": "B", "planted": "2025-07-01" }
+  ],
+  "events": [
+    { "tree": "A1", "date": "2026-11-25", "type": "done", "rule": "NPK 16-16-16" },
+    { "tree": "A1", "date": "2026-10-01", "type": "done", "rule": "Magnesium sulfat" },
+    { "tree": "A2", "date": "2026-11-10", "type": "done", "rule": "NPK 16-16-16" },
+    { "tree": "A2", "date": "2026-09-20", "type": "done", "rule": "Abu + sekam bakar" },
+    { "tree": "B1", "date": "2026-10-05", "type": "flowering" },
+    { "tree": "B2", "date": "2026-12-12", "type": "done", "rule": "NPK 16-16-16" }
+  ]
+}
