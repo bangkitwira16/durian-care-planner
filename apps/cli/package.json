@@ -1,0 +1,15 @@
+{
+  "name": "@durian/cli",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "durian-plan": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@durian/engine": "0.1.0"
+  }
+}
