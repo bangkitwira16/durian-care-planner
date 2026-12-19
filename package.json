@@ -1,0 +1,27 @@
+{
+  "name": "durian-care-planner",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A care-plan engine for small durian orchards: grower-written rules, a per-tree scheduler that explains itself, conflict checks and calendar (.ics) export.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/engine",
+    "apps/cli",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "npm run build -w packages/engine && npm run build -w apps/cli",
+    "test": "npm run build && node --test \"packages/engine/dist/test/*.test.js\"",
+    "demo": "npm run build && node apps/cli/dist/index.js --orchard sample/orchard.json --rules sample/durian.rules --from 2026-12-19 --days 120 --explain",
+    "web": "npm run build -w packages/engine && npm run dev -w apps/web",
+    "web:build": "npm run build -w packages/engine && npm run build -w apps/web"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
